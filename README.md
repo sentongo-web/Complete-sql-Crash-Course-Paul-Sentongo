@@ -10,14 +10,14 @@ Every chapter teaches one concept at a time, uses real datasets with real-world 
 
 You do not need any experience. If you know how to open a spreadsheet, you can follow this course.
 
-| You are | Start here |
-|---|---|
-| Complete beginner | Chapter 00 — Getting Started |
-| Know SELECT but not much else | Chapter 02 — Basic SQL |
-| Comfortable with basics, want JOINs | Chapter 05 — Joins |
-| Know JOINs, want analytics SQL | Chapter 07 — Window Functions |
-| Experienced, want performance | Chapter 14 — Indexes |
-| Looking for interview prep | Chapter 29 — Interview Prep |
+| You are                             | Start here                     |
+| ----------------------------------- | ------------------------------ |
+| Complete beginner                   | Chapter 00 — Getting Started  |
+| Know SELECT but not much else       | Chapter 02 — Basic SQL        |
+| Comfortable with basics, want JOINs | Chapter 05 — Joins            |
+| Know JOINs, want analytics SQL      | Chapter 07 — Window Functions |
+| Experienced, want performance       | Chapter 14 — Indexes          |
+| Looking for interview prep          | Chapter 29 — Interview Prep   |
 
 ---
 
@@ -69,74 +69,74 @@ docker-compose up -d
 
 ### Beginner
 
-| Chapter | Topic | What you learn |
-|---|---|---|
-| [00](00-getting-started/) | Getting Started | What SQL is, how to set up, your first query |
-| [01](01-database-fundamentals/) | Database Fundamentals | Tables, rows, columns, primary keys, foreign keys, data types |
-| [02](02-basic-sql/) | Basic SQL | SELECT, INSERT, UPDATE, DELETE |
-| [03](03-filtering-sorting/) | Filtering and Sorting | WHERE, AND, OR, LIKE, IN, BETWEEN, ORDER BY, LIMIT |
-| [04](04-aggregation-grouping/) | Aggregation and Grouping | COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING |
+| Chapter                      | Topic                    | What you learn                                                |
+| ---------------------------- | ------------------------ | ------------------------------------------------------------- |
+| [00](00-getting-started/)       | Getting Started          | What SQL is, how to set up, your first query                  |
+| [01](01-database-fundamentals/) | Database Fundamentals    | Tables, rows, columns, primary keys, foreign keys, data types |
+| [02](02-basic-sql/)             | Basic SQL                | SELECT, INSERT, UPDATE, DELETE                                |
+| [03](03-filtering-sorting/)     | Filtering and Sorting    | WHERE, AND, OR, LIKE, IN, BETWEEN, ORDER BY, LIMIT            |
+| [04](04-aggregation-grouping/)  | Aggregation and Grouping | COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING                   |
 
 ### Intermediate
 
-| Chapter | Topic | What you learn |
-|---|---|---|
-| [05](05-joins-made-simple/) | Joins | INNER, LEFT, RIGHT, FULL OUTER, SELF, CROSS JOIN |
-| [06](06-subqueries-ctes/) | Subqueries and CTEs | Nested queries, WITH clause, correlated subqueries, recursion |
-| [07](07-window-functions/) | Window Functions | ROW_NUMBER, RANK, LAG, LEAD, running totals, moving averages |
-| [08](08-data-cleaning-with-sql/) | Data Cleaning | NULL handling, deduplication, string fixing, validation |
-| [09](09-sql-for-analytics/) | SQL for Analytics | Business KPIs, cohort analysis, funnel queries |
+| Chapter                       | Topic               | What you learn                                                |
+| ----------------------------- | ------------------- | ------------------------------------------------------------- |
+| [05](05-joins-made-simple/)      | Joins               | INNER, LEFT, RIGHT, FULL OUTER, SELF, CROSS JOIN              |
+| [06](06-subqueries-ctes/)        | Subqueries and CTEs | Nested queries, WITH clause, correlated subqueries, recursion |
+| [07](07-window-functions/)       | Window Functions    | ROW_NUMBER, RANK, LAG, LEAD, running totals, moving averages  |
+| [08](08-data-cleaning-with-sql/) | Data Cleaning       | NULL handling, deduplication, string fixing, validation       |
+| [09](09-sql-for-analytics/)      | SQL for Analytics   | Business KPIs, cohort analysis, funnel queries                |
 
 ### Applied
 
-| Chapter | Topic | What you learn |
-|---|---|---|
+| Chapter                         | Topic            | What you learn                                         |
+| ------------------------------- | ---------------- | ------------------------------------------------------ |
 | [10](10-sql-for-data-engineering/) | Data Engineering | ETL pipelines, staging tables, data warehouse patterns |
-| [11](11-sql-for-web-applications/) | Web Applications | CRUD, user sessions, migrations |
-| [12](12-database-design/) | Database Design | Schema design, ER diagrams, choosing relationships |
-| [13](13-normalization/) | Normalization | 1NF, 2NF, 3NF, BCNF, and when to denormalize |
+| [11](11-sql-for-web-applications/) | Web Applications | CRUD, user sessions, migrations                        |
+| [12](12-database-design/)          | Database Design  | Schema design, ER diagrams, choosing relationships     |
+| [13](13-normalization/)            | Normalization    | 1NF, 2NF, 3NF, BCNF, and when to denormalize           |
 
 ### Performance
 
-| Chapter | Topic | What you learn |
-|---|---|---|
-| [14](14-indexes-performance/) | Indexes | B-tree, composite, covering indexes, when indexes help |
-| [15](15-query-optimization/) | Query Optimization | EXPLAIN ANALYZE, slow query patterns, rewrites |
-| [16](16-memory-optimization/) | Memory and Efficiency | Pagination, streaming, avoiding memory spills |
+| Chapter                    | Topic                 | What you learn                                         |
+| -------------------------- | --------------------- | ------------------------------------------------------ |
+| [14](14-indexes-performance/) | Indexes               | B-tree, composite, covering indexes, when indexes help |
+| [15](15-query-optimization/)  | Query Optimization    | EXPLAIN ANALYZE, slow query patterns, rewrites         |
+| [16](16-memory-optimization/) | Memory and Efficiency | Pagination, streaming, avoiding memory spills          |
 
 ### Advanced Features
 
-| Chapter | Topic | What you learn |
-|---|---|---|
-| [17](17-transactions-acid/) | Transactions and ACID | BEGIN, COMMIT, ROLLBACK, isolation levels, deadlocks |
-| [18](18-stored-procedures-functions/) | Stored Procedures | Functions, procedures, triggers |
-| [19](19-views-materialized-views/) | Views | Simple views, materialized views, refresh strategies |
-| [20](20-partitioning-sharding/) | Partitioning | Range, list, hash partitioning; sharding concepts |
-| [21](21-security-permissions/) | Security | GRANT, REVOKE, roles, row-level security, SQL injection defense |
+| Chapter                            | Topic                 | What you learn                                                  |
+| ---------------------------------- | --------------------- | --------------------------------------------------------------- |
+| [17](17-transactions-acid/)           | Transactions and ACID | BEGIN, COMMIT, ROLLBACK, isolation levels, deadlocks            |
+| [18](18-stored-procedures-functions/) | Stored Procedures     | Functions, procedures, triggers                                 |
+| [19](19-views-materialized-views/)    | Views                 | Simple views, materialized views, refresh strategies            |
+| [20](20-partitioning-sharding/)       | Partitioning          | Range, list, hash partitioning; sharding concepts               |
+| [21](21-security-permissions/)        | Security              | GRANT, REVOKE, roles, row-level security, SQL injection defense |
 
 ### SQL with Python
 
-| Chapter | Topic | What you learn |
-|---|---|---|
-| [22](22-sql-with-python/) | SQL with Python | sqlite3, psycopg2, SQLAlchemy |
-| [23](23-sql-with-pandas/) | SQL with Pandas | read_sql, to_sql, mixing pandas and SQL |
-| [24](24-sql-with-apis/) | SQL with APIs | FastAPI + PostgreSQL, building REST endpoints |
+| Chapter                | Topic           | What you learn                                |
+| ---------------------- | --------------- | --------------------------------------------- |
+| [22](22-sql-with-python/) | SQL with Python | sqlite3, psycopg2, SQLAlchemy                 |
+| [23](23-sql-with-pandas/) | SQL with Pandas | read_sql, to_sql, mixing pandas and SQL       |
+| [24](24-sql-with-apis/)   | SQL with APIs   | FastAPI + PostgreSQL, building REST endpoints |
 
 ### Dialects and Cloud
 
-| Chapter | Topic | What you learn |
-|---|---|---|
-| [25](25-sql-for-bi-dashboards/) | BI and Dashboards | Reporting queries, pivot tables, dashboard SQL |
-| [26](26-sql-variants-comparison/) | SQL Variants | PostgreSQL vs MySQL vs SQLite vs BigQuery differences |
-| [27](27-database-engines-comparison/) | Database Engines | Relational vs NoSQL vs columnar — when to use what |
-| [28](28-cloud-databases/) | Cloud Databases | BigQuery, Snowflake, Redshift, Aurora |
+| Chapter                            | Topic             | What you learn                                        |
+| ---------------------------------- | ----------------- | ----------------------------------------------------- |
+| [25](25-sql-for-bi-dashboards/)       | BI and Dashboards | Reporting queries, pivot tables, dashboard SQL        |
+| [26](26-sql-variants-comparison/)     | SQL Variants      | PostgreSQL vs MySQL vs SQLite vs BigQuery differences |
+| [27](27-database-engines-comparison/) | Database Engines  | Relational vs NoSQL vs columnar — when to use what   |
+| [28](28-cloud-databases/)             | Cloud Databases   | BigQuery, Snowflake, Redshift, Aurora                 |
 
 ### Career
 
-| Chapter | Topic | What you learn |
-|---|---|---|
-| [29](29-interview-preparation/) | Interview Prep | 100+ questions with answers, patterns companies test |
-| [30](30-capstone-projects/) | Capstone Projects | Five end-to-end projects for your portfolio |
+| Chapter                      | Topic             | What you learn                                       |
+| ---------------------------- | ----------------- | ---------------------------------------------------- |
+| [29](29-interview-preparation/) | Interview Prep    | 100+ questions with answers, patterns companies test |
+| [30](30-capstone-projects/)     | Capstone Projects | Five end-to-end projects for your portfolio          |
 
 ---
 
@@ -144,11 +144,11 @@ docker-compose up -d
 
 All datasets come with table creation scripts (PostgreSQL and SQLite), sample data, and a data dictionary.
 
-| Dataset | Domain | What it contains |
-|---|---|---|
-| [Retail Store](datasets/retail_store/) | Commerce | Customers, products, orders, stores, employees |
-| [Hospital](datasets/hospital/) | Healthcare | Patients, doctors, appointments, diagnoses |
-| [Banking](datasets/banking/) | Finance | Accounts, customers, transactions |
+| Dataset                             | Domain     | What it contains                               |
+| ----------------------------------- | ---------- | ---------------------------------------------- |
+| [Retail Store](datasets/retail_store/) | Commerce   | Customers, products, orders, stores, employees |
+| [Hospital](datasets/hospital/)         | Healthcare | Patients, doctors, appointments, diagnoses     |
+| [Banking](datasets/banking/)           | Finance    | Accounts, customers, transactions              |
 
 The retail store dataset is used throughout the beginner and intermediate chapters.
 
@@ -214,6 +214,6 @@ MIT. Use anything here freely for learning, teaching, or building.
 
 ## Author
 
-Paul Sentongo — data professional based in Uganda.
+Paul Sentongo — Data Scientist.
 
-GitHub: [@paulsentongo](https://github.com/paulsentongo)
+GitHub: https://github.com/sentongo-web/
