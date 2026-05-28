@@ -1,0 +1,71 @@
+# SQL Made Simple — .gitignore
+
+# ─── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+*.egg
+
+# ─── Jupyter Notebooks ─────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Environment and Secrets ────────────────────────────────────
+.env
+.env.local
+.env.production
+*.secret
+secrets.json
+config.local.py
+
+# ─── SQLite Database Files ─────────────────────────────────────
+# (we keep .sql scripts but not generated .db files)
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── PostgreSQL Dumps ──────────────────────────────────────────
+*.dump
+*.backup
+
+# ─── macOS ─────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ─── Windows ───────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ─── Linux ─────────────────────────────────────────────────────
+*~
+
+# ─── IDEs and Editors ──────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# ─── Docker ────────────────────────────────────────────────────
+docker-data/
+
+# ─── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Test output ────────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml

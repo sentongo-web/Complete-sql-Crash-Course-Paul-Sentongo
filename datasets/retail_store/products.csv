@@ -1,0 +1,29 @@
+product_id,product_name,category_id,category_name,unit_price,cost_price,stock_quantity,unit,supplier
+1,Unga Pembe Maize Flour 2kg,1,Grains & Flour,8500,6200,320,pack,Pembe Flour Mills
+2,Sembe Posho Flour 5kg,1,Grains & Flour,19000,14000,180,pack,Sembe Mills Ltd
+3,Pishori Rice 5kg,1,Grains & Flour,28000,21000,250,pack,Kenya Rice Ltd
+4,Rolled Oats 500g,1,Grains & Flour,9500,7000,90,pack,Weetabix East Africa
+5,Coca-Cola 500ml,2,Beverages,2500,1600,500,bottle,COCA-COLA CENTRAL AFRICA
+6,Riham Cola 1.5L,2,Beverages,4000,2800,300,bottle,Riham Foods
+7,Rwenzori Water 500ml,2,Beverages,1500,900,800,bottle,Rwenzori Beverages
+8,Club Pilsener 500ml,2,Beverages,5000,3600,420,bottle,Nile Breweries
+9,Minute Maid Orange Juice 1L,2,Beverages,7500,5500,160,carton,COCA-COLA CENTRAL AFRICA
+10,Stoney Tangawizi 300ml,2,Beverages,2000,1300,350,bottle,COCA-COLA CENTRAL AFRICA
+11,Lato Full Cream Milk 1L,3,Dairy & Eggs,5500,4200,200,carton,Pearl Dairy Farms
+12,Brookside Yogurt Strawberry 500g,3,Dairy & Eggs,7000,5300,120,tub,Brookside Dairy Kenya
+13,Fresh Eggs (tray of 30),3,Dairy & Eggs,21000,16000,85,tray,Kuku Farm Uganda
+14,Mukwano Cooking Oil 2L,4,Cooking Essentials,18000,13500,310,bottle,Mukwano Industries
+15,Golden Fry Oil 5L,4,Cooking Essentials,42000,32000,140,jerrycan,Bidco Uganda
+16,Sugar 2kg,4,Cooking Essentials,9500,7200,400,pack,Kakira Sugar Works
+17,Iodized Salt 1kg,4,Cooking Essentials,3500,2400,380,pack,Sapon Salt
+18,Royco Mchuzi Mix 100g,4,Cooking Essentials,3000,2100,290,sachet,Unilever East Africa
+19,Lifebouy Bar Soap 100g,5,Personal Care,2500,1700,500,piece,Unilever East Africa
+20,Colgate Toothpaste 75ml,5,Personal Care,6000,4400,280,tube,Colgate-Palmolive
+21,Sunlight Dishwashing Liquid 750ml,5,Personal Care,8500,6200,190,bottle,Unilever East Africa
+22,Vaseline Lotion 400ml,5,Personal Care,12000,9000,150,bottle,Unilever East Africa
+23,Omo Detergent 1kg,6,Household,11000,8000,220,pack,Unilever East Africa
+24,Toilex Tissue 12 Rolls,6,Household,18000,13500,170,pack,Paper Products Uganda
+25,Jik Bleach 750ml,6,Household,7500,5500,130,bottle,Unilever East Africa
+26,Oreo Biscuits 137g,9,Snacks,6500,4800,230,pack,Mondelez
+27,Lays Potato Chips 100g,9,Snacks,5000,3600,280,pack,Frito-Lay
+28,Cadbury Bournvita 500g,9,Snacks,22000,16500,100,tin,Mondelez

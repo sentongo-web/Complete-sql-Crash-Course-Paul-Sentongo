@@ -1,0 +1,95 @@
+version: "3.9"
+
+# SQL Made Simple — Docker Learning Environment
+# Author: Paul Sentongo
+#
+# Starts:
+#   - PostgreSQL 15 database server
+#   - pgAdmin 4 (web-based GUI for PostgreSQL)
+#   - MySQL 8 database server (optional)
+#
+# Usage:
+#   docker-compose up -d          → Start all services
+#   docker-compose down           → Stop all services
+#   docker-compose logs postgres  → View PostgreSQL logs
+
+services:
+
+  # ─── PostgreSQL — Main learning database ───────────────────────
+  postgres:
+    image: postgres:15-alpine
+    container_name: sql-made-simple-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: paul
+      POSTGRES_PASSWORD: learnSQL2024
+      POSTGRES_DB: sql_made_simple
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./datasets/retail_store/create_tables_postgres.sql:/docker-entrypoint-initdb.d/01_retail.sql
+      - ./datasets/hospital/create_tables_postgres.sql:/docker-entrypoint-initdb.d/02_hospital.sql
+    networks:
+      - sql_network
+
+  # ─── pgAdmin — Web GUI for PostgreSQL ──────────────────────────
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: sql-made-simple-pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: paul@sqlmadesimple.com
+      PGADMIN_DEFAULT_PASSWORD: learnSQL2024
+    ports:
+      - "5050:80"
+    depends_on:
+      - postgres
+    networks:
+      - sql_network
+
+  # ─── MySQL — For dialect comparison exercises ───────────────────
+  mysql:
+    image: mysql:8.0
+    container_name: sql-made-simple-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: learnSQL2024
+      MYSQL_DATABASE: sql_made_simple
+      MYSQL_USER: paul
+      MYSQL_PASSWORD: learnSQL2024
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - sql_network
+
+volumes:
+  postgres_data:
+  mysql_data:
+
+networks:
+  sql_network:
+    driver: bridge
+
+# ─── Connection Details ─────────────────────────────────────────
+#
+# PostgreSQL:
+#   Host:     localhost
+#   Port:     5432
+#   Database: sql_made_simple
+#   User:     paul
+#   Password: learnSQL2024
+#
+# pgAdmin (Browser GUI):
+#   URL:      http://localhost:5050
+#   Email:    paul@sqlmadesimple.com
+#   Password: learnSQL2024
+#
+# MySQL:
+#   Host:     localhost
+#   Port:     3306
+#   Database: sql_made_simple
+#   User:     paul
+#   Password: learnSQL2024

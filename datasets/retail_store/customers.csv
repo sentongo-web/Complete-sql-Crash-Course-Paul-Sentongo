@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,city,country,date_of_birth,loyalty_points
+1,Amina,Nalwanga,amina.n@email.com,+256701234001,Kampala,Uganda,1990-03-15,4200
+2,John,Okello,john.o@email.com,+256701234002,Kampala,Uganda,1985-07-22,1800
+3,Grace,Mensah,grace.m@email.com,+233241234001,Accra,Ghana,1992-11-08,950
+4,Samuel,Osei,samuel.o@email.com,+233241234002,Kumasi,Ghana,1988-01-30,3100
+5,Fatima,Diallo,fatima.d@email.com,+221771234001,Dakar,Senegal,1995-05-17,700
+6,Kwame,Asante,kwame.a@email.com,+233241234003,Accra,Ghana,1991-09-03,2200
+7,Ngozi,Adeyemi,ngozi.a@email.com,+234801234001,Lagos,Nigeria,1987-04-25,5100
+8,Aisha,Mwangi,aisha.m@email.com,+254701234001,Nairobi,Kenya,1993-12-11,3600
+9,Emmanuel,Mugenyi,emma.m@email.com,+256701234003,Kampala,Uganda,1989-08-14,1400
+10,Rebecca,Atim,rebecca.a@email.com,+256701234004,Gulu,Uganda,1994-02-28,2800
+11,David,Kamau,david.k@email.com,+254701234002,Nairobi,Kenya,1986-06-19,1600
+12,Sarah,Otieno,sarah.o@email.com,+254701234003,Mombasa,Kenya,1997-10-05,400
+13,Michael,Ssemakula,michael.s@email.com,+256701234005,Kampala,Uganda,1984-12-31,6300
+14,Josephine,Nakato,josephine.n@email.com,+256701234006,Kampala,Uganda,1999-03-07,890
+15,Ibrahim,Sesay,ibrahim.s@email.com,+232231234001,Freetown,Sierra Leone,1991-07-16,1100
+16,Catherine,Uwimana,catherine.u@email.com,+250781234001,Kigali,Rwanda,1996-09-22,2400
+17,Francis,Kato,francis.k@email.com,+256701234007,Jinja,Uganda,1988-11-04,3750
+18,Mercy,Wanjiku,mercy.w@email.com,+254701234004,Nairobi,Kenya,1993-04-18,1950
+19,Robert,Omondi,robert.o@email.com,+254701234005,Kisumu,Kenya,1990-01-29,800
+20,Agnes,Nambi,agnes.n@email.com,+256701234008,Mbarara,Uganda,1987-08-12,5500
